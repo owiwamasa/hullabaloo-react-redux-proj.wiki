@@ -7,7 +7,7 @@
 
 2. Comments
 * Logged in users can write comments on podcast episodes
-- Edit and delete their own comments
+-- Edit and delete their own comments
 * All users can view comments
 
 3. Plays
