@@ -49,7 +49,7 @@
 | id          | integer   | PK, not null |
 | tag         | string    | not null     |
 
-# Follows (Bonus)
+# Followers (Bonus)
 | Column Name | Data Type | Details      |
 |-------------|-----------|--------------|
 | id          | integer   | PK, not null |
